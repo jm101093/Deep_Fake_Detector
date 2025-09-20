@@ -1,0 +1,9 @@
+# Optimal thresholds determined through analysis
+benford_threshold = 0.050000
+dct_threshold = 0.161111
+
+# Metrics with these thresholds:
+accuracy = 1.000000
+precision = 1.000000
+recall = 1.000000
+f1_score = 1.000000

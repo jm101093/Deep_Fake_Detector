@@ -494,7 +494,7 @@ If you use this detector in research, please cite the following papers that form
 ```bibtex
 @software{deepfake_detector,
     title={DeepFake Detector using Benford's Law and DCT Analysis},
-    author={[Oliver Giudice 1,* , Luca Guarnera 1,2 and Sebastiano Battiato]},
+    author={[Jeremy McLaurin]},
     year={2024},
     url={[Repository URL]},
     note={Implementation based on Vishnu (2021) with enhanced multi-modal detection capabilities}
